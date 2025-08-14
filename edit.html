@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Application</title>
+</head>
+<body>
+    <h2>Edit Job Application</h2>
+    <form method="POST">
+        {{ form.hidden_tag() }}
+        {{ form.name.label }} {{ form.name() }}<br>
+        {{ form.email.label }} {{ form.email() }}<br>
+        {{ form.job_title.label }} {{ form.job_title() }}<br>
+        {{ form.status.label }} {{ form.status() }}<br>
+        {{ form.submit() }}
+    </form>
+</body>
+</html>
